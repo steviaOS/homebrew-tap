@@ -5,7 +5,7 @@ cask "steviaos-dock-expose" do
   url "https://github.com/steventheworker/Dock-Expose-home/releases/download/v#{version}/Dock-Expose-#{version}.zip"
 
   name "Dock Exposé"
-  desc "Window previews and enhanced App Exposé for macOS"
+  desc "Window previews and enhanced App Exposé and Mission Control for macOS"
   homepage "https://github.com/steventheworker/Dock-Expose-home"
   auto_updates true
 
